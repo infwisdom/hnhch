@@ -1,5 +1,5 @@
 /* 교회소식 */
-.notice-strip{background:#fbf3e8;border-bottom:1px solid #efdcc4}
+.notice-strip{background:#fbf3e8;border-bottom:1px solid #efdcc4;padding:0 !important}
 .notice-strip .container{display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap;padding-top:.9rem;padding-bottom:.9rem;text-align:center}
 .notice-strip .tag{background:#b8323a;color:#fff;font-size:.8rem;font-weight:700;padding:.2rem .6rem;border-radius:999px}
 .notice-strip a{color:#1c1c1e;font-weight:600;text-decoration:none}
