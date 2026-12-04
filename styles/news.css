@@ -25,3 +25,5 @@
 .post-body th{width:6.5rem;color:#666;font-weight:600}
 .post-back{display:inline-block;margin-top:2rem}
 @media(max-width:768px){.concert-banner h1{font-size:1.8rem}.concert-banner::before,.concert-banner::after{font-size:1rem}}
+
+.news-item .cat{display:inline-block;background:#b8323a;color:#fff;font-size:.75rem;font-weight:700;padding:.1rem .5rem;border-radius:999px;margin-right:.4rem;vertical-align:1px}

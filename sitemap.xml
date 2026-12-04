@@ -37,12 +37,17 @@
   </url>
   <url>
     <loc>https://haenamchurch.kr/news.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://haenamchurch.kr/news-2026-healing-concert.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://haenamchurch.kr/news-2026-advent-tree.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
