@@ -43,6 +43,7 @@
     </script>
     <link rel="stylesheet" href="styles/index.css">
     <link rel="stylesheet" href="styles/news.css">
+    <link rel="stylesheet" href="styles/home.css">
     <link rel="stylesheet" as="style" crossorigin
         href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
@@ -59,138 +60,199 @@
             <nav>
                 <button class="mobile-menu-btn">☰</button>
                 <ul class="nav-menu">
-                    <li><a href="index.html" class="active">홈</a></li>
+                    <li><a href="index.html#first-visit" class="active">처음 오셨나요?</a></li>
+                    <li><a href="worship.html">예배안내</a></li>
+                    <li><a href="directions.html">오시는길</a></li>
                     <li><a href="about.html">교회소개</a></li>
                     <li><a href="facilities.html">시설안내</a></li>
-                    <li><a href="worship.html">예배안내</a></li>
-                    <li><a href="ministry.html">제자훈련</a></li>
                     <li><a href="next_gen.html">다음세대</a></li>
+                    <li><a href="ministry.html">제자훈련</a></li>
                     <li><a href="news.html">게시판</a></li>
-                    <li><a href="directions.html">오시는길</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
     <main>
-        <!-- Hero Section -->
-        <section class="hero">
+        <!-- 첫 화면: 처음 오시는 분 -->
+        <section class="welcome-hero">
             <div class="container">
-                <h1>사랑받고 사랑하며<br>함께 성장하는 공동체</h1>
-                <p>해남성결의교회에 오신 것을 환영합니다.</p>
-                <div class="hero-buttons">
-                    <a href="worship.html" class="btn btn-primary">예배안내</a>
-                    <a href="about.html" class="btn btn-outline">교회둘러보기</a>
+                <span class="eyebrow">전라남도 해남읍 · 기독교대한성결교회</span>
+                <h1>해남에서 교회를 찾고 계신가요?</h1>
+                <p class="lead">처음이어도 괜찮습니다. 혼자 오셔도, 가족과 함께 오셔도 <br>해남성결의교회가 반갑게 맞이하겠습니다.</p>
+                <div class="quick-facts">
+                    <span><i class="ri-time-line"></i>주일예배 오전 11시</span>
+                    <span><i class="ri-map-pin-line"></i>해남군청 도보 5분</span>
+                    <span><i class="ri-parking-box-line"></i>주차 가능</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#first-visit" class="btn btn-warm">처음 오시는 분 안내</a>
+                    <a href="#visit" class="btn btn-ghost">오시는 길</a>
+                    <a href="tel:061-535-1999" class="btn btn-ghost"><i class="ri-phone-line"></i>&nbsp;전화 문의</a>
                 </div>
             </div>
         </section>
 
-        <!-- About/Values Section -->
-        <section class="values">
+        <!-- 처음 오시는 분께 -->
+        <section class="section-pad" id="first-visit">
             <div class="container">
-                <div class="section-header">
-                    <h2>해남성결의교회에 오신 것을 환영합니다</h2>
-                    <p class="section-subtitle">하나님의 사랑 안에서 함께 성장하는 공동체입니다.</p>
+                <div class="sec-title">
+                    <h2>처음 오시는 분께</h2>
+                    <p>교회가 낯설어도 걱정하지 마세요. 이것만 알면 됩니다.</p>
                 </div>
-                <div class="value-grid">
-                    <div class="value-card">
-                        <div class="icon-wrapper bg-blue">
-                            <i class="ri-book-open-line"></i>
-                        </div>
-                        <h3>말씀 중심</h3>
-                        <p>성경 말씀을 중심으로 한 예배와 교육을 통해 신앙의 기초를 든든히 세워갑니다.</p>
+                <div class="steps">
+                    <div class="step">
+                        <span class="num">1</span>
+                        <h3>언제 오면 되나요?</h3>
+                        <p>매주 <strong>주일(일요일) 오전 11시</strong>에 예배를 드립니다. 어린이와 청소년은 <strong>오전 9시</strong> 다음세대 예배가 따로 있습니다. <a href="worship.html">전체 예배 시간 →</a></p>
                     </div>
-                    <div class="value-card">
-                        <div class="icon-wrapper bg-green">
-                            <i class="ri-heart-3-line"></i>
-                        </div>
-                        <h3>사랑의 공동체</h3>
-                        <p>서로 사랑하고 돌보며, 하나님의 사랑을 실천하는 따뜻한 공동체를 만들어 갑니다.</p>
+                    <div class="step">
+                        <span class="num">2</span>
+                        <h3>어디로 오나요?</h3>
+                        <p>전라남도 해남군 해남읍 서성2길 31. <strong>해남군청에서 걸어서 5분</strong> 거리입니다. 교회 주차장과 바로 옆 공영주차장이 있어 차로 오셔도 편합니다.</p>
                     </div>
-                    <div class="value-card">
-                        <div class="icon-wrapper bg-purple">
-                            <i class="ri-hand-heart-line"></i>
-                        </div>
-                        <h3>섬김과 나눔</h3>
-                        <p>지역사회를 섬기고 이웃과 함께 나누는 삶을 통해 하나님의 사랑을 전합니다.</p>
+                    <div class="step">
+                        <span class="num">3</span>
+                        <h3>와서 무엇을 하나요?</h3>
+                        <p>예배 시간에 맞춰 오시면 친절하게 안내해 드립니다. 미리 연락 주시면 더 반갑게 기다리겠습니다. <a href="tel:061-535-1999">061-535-1999</a></p>
+                    </div>
+                    <div class="step">
+                        <span class="num">4</span>
+                        <h3>아이와 함께 가도 되나요?</h3>
+                        <p>물론입니다. 6명의 교사가 아이들의 신앙교육을 돕고, 아이들이 함께 어울릴 놀이 공간도 있습니다. <a href="next_gen.html">다음세대 안내 →</a></p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Directions Section -->
-        <section class="directions-home">
+        <!-- 우리 교회는 이런 교회입니다 -->
+        <section class="section-pad section-soft" id="strengths">
             <div class="container">
-                <div class="section-header">
+                <div class="sec-title">
+                    <h2>작은 교회라서 할 수 있는 것들</h2>
+                    <p>해남성결의교회는 이런 교회입니다.</p>
+                </div>
+                <div class="strengths">
+                    <div class="strength">
+                        <div class="ico"><i class="ri-user-heart-line"></i></div>
+                        <h3>한 사람 한 사람을 위한 교회</h3>
+                        <p>작은 교회는 큰 교회가 할 수 없는 일을 할 수 있습니다. 우리는 한 사람 한 사람의 필요를 함께 고민하고, 그 사람에게 꼭 맞는 도움을 적극적으로 찾아 드립니다.</p>
+                    </div>
+                    <div class="strength">
+                        <div class="ico"><i class="ri-home-heart-line"></i></div>
+                        <h3>언제든 편하게 머물 수 있는 공간</h3>
+                        <p>편의시설만큼은 어느 교회 못지않습니다. 아이들이 쉬고 어울리는 쉼터, 언제든 끓여 먹을 수 있는 라면 기계, 언제든 먹을 수 있는 무료 간식, 그리고 늘 열려 있는 기도의 자리가 있습니다.</p>
+                        <div class="chips"><span>아이들 쉼터</span><span>라면 기계</span><span>무료 간식</span><span>24시간 기도자리</span></div>
+                    </div>
+                    <div class="strength">
+                        <div class="ico"><i class="ri-book-open-line"></i></div>
+                        <h3>내게 맞는 신앙 공부</h3>
+                        <p>성도의 신앙 성장을 위해 여러 방향의 기초 교육을 합니다. 한 사람 한 사람의 필요를 듣고, 그에 맞는 공부를 함께 시작합니다.</p>
+                        <div class="chips"><span>역사로 보는 성경맥잡기</span><span>주제로 보는 성경맥잡기</span><span>지리로 보는 성경맥잡기</span><span>중보기도학교</span><span>TEE 제자훈련</span></div>
+                    </div>
+                    <div class="strength">
+                        <div class="ico"><i class="ri-seedling-line"></i></div>
+                        <h3>신앙을 넘어 인생의 과제까지 함께</h3>
+                        <p>우리는 신앙뿐 아니라 인생의 시기마다 마주하는 과제에도 관심을 가집니다. 필요한 분이 있을 때마다 수시로 모임을 엽니다.</p>
+                        <div class="chips"><span><b>학생</b>가들리가든 제자훈련</span><span><b>부모</b>기독학부모교실</span><span><b>중년 여성</b>마더와이즈</span><span><b>노년</b>꿈꾸는3막</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 담임목사 인사 -->
+        <section class="section-pad">
+            <div class="container greeting">
+                <img src="assets/senior_pastor.jpg" alt="해남성결의교회 담임목사 이홍주" loading="lazy">
+                <div>
+                    <blockquote>"샬롬! 해남성결의교회를 찾아주신 여러분을 진심으로 환영합니다. 우리 교회는 '요람에서 무덤까지' 믿음 안에서 함께 걸어가는 교회입니다. 이 따뜻한 공동체 안에서 하나님의 사랑과 새로운 가족의 품을 경험하시길 바랍니다."</blockquote>
+                    <div class="sign">담임목사 이홍주</div>
+                    <a class="more" href="about.html">교회 소개 더 보기 →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 교회 둘러보기 -->
+        <section class="section-pad">
+            <div class="container">
+                <div class="sec-title">
+                    <h2>교회를 미리 둘러보세요</h2>
+                    <p>오시기 전에 어떤 곳인지 먼저 보시면 마음이 한결 편합니다.</p>
+                </div>
+                <div class="space-grid">
+                    <a class="space" href="facilities.html"><img src="assets/main_chapel.jpg" alt="해남성결의교회 본당" ><span>본당<small>약 80명이 함께 예배드리는 공간</small></span></a>
+                    <a class="space" href="facilities.html"><img src="assets/fellowship_hall.jpg" alt="해남성결의교회 친교실" ><span>친교실<small>식사와 교제를 나누는 곳</small></span></a>
+                    <a class="space" href="facilities.html"><img src="assets/prayer_room.jpg" alt="해남성결의교회 기도자리" ><span>기도자리<small>누구나 24시간 기도할 수 있는 곳</small></span></a>
+                    <a class="space" href="facilities.html"><img src="assets/playground.jpg" alt="해남성결의교회 놀이터" ><span>놀이터<small>탁구·당구·보드게임</small></span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 최근 소식 -->
+        <section class="section-pad section-soft">
+            <div class="container">
+                <div class="sec-title">
+                    <h2>요즘 해남성결의교회는</h2>
+                    <p>교회의 행사와 절기 소식입니다. <a href="news.html" style="color:#b8323a;font-weight:700">게시판 전체 보기 →</a></p>
+                </div>
+                <div class="home-news">
+                    <a href="news-2026-healing-concert.html"><span class="cat">행사</span><span class="d">2026. 12. 2</span><h3>태신자 초청잔치 · 2026 해남성결 힐링 콘서트</h3><p>찬양과 이야기로 함께 웃고 위로받은 따뜻한 밤이었습니다.</p></a>
+                    <a href="news-2026-advent-tree.html"><span class="cat">절기</span><span class="d">2026. 11. 29</span><h3>대림절, 성탄트리를 밝혔습니다</h3><p>성탄의 기쁨을 함께 나누고 싶은 분은 언제든 오세요.</p></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 오시는 길 -->
+        <section class="section-pad" id="visit">
+            <div class="container">
+                <div class="sec-title">
                     <h2>오시는 길</h2>
-                    <p class="section-subtitle">해남성결의교회로 오시는 길을 안내해드립니다</p>
+                    <p>해남군청에서 걸어서 5분, 주차 걱정 없이 오세요.</p>
                 </div>
-                <div class="directions-grid">
-                    <!-- Map -->
-                    <div class="map-container">
-                        <iframe
-                            src="https://maps.google.com/maps?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%ED%95%B4%EB%82%A8%EA%B5%B0%20%ED%95%B4%EB%82%A8%EC%9D%8D%20%EC%84%9C%EC%84%B12%EA%B8%B8%2031&z=17&hl=ko&output=embed"
-                            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
-                            referrerpolicy="no-referrer-when-downgrade"></iframe>
-                    </div>
-
-                    <!-- Contact Info -->
-                    <div class="contact-info-card">
-                        <h3>연락처 정보</h3>
-                        <ul class="contact-list">
-                            <li>
-                                <div class="icon-box bg-blue-light">
-                                    <i class="ri-map-pin-line"></i>
-                                </div>
-                                <div class="info-content">
-                                    <span class="label">주소</span>
-                                    <span class="value">전라남도 해남군 해남읍 서성2길 31</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="icon-box bg-green-light">
-                                    <i class="ri-phone-line"></i>
-                                </div>
-                                <div class="info-content">
-                                    <span class="label">전화번호</span>
-                                    <span class="value">061-535-1999</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="icon-box bg-orange-light">
-                                    <i class="ri-mail-line"></i>
-                                </div>
-                                <div class="info-content">
-                                    <span class="label">이메일</span>
-                                    <span class="value">haenamholych@gmail.com</span>
-                                </div>
-                            </li>
-                            <li>
-                                <div class="icon-box bg-red-light">
-                                    <i class="ri-youtube-line"></i>
-                                </div>
-                                <div class="info-content">
-                                    <span class="label">유튜브</span>
-                                    <span class="value">@해남성결의교회</span>
-                                </div>
-                            </li>
+                <div class="visit">
+                    <iframe src="https://maps.google.com/maps?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84%20%ED%95%B4%EB%82%A8%EA%B5%B0%20%ED%95%B4%EB%82%A8%EC%9D%8D%20%EC%84%9C%EC%84%B12%EA%B8%B8%2031&z=17&hl=ko&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="해남성결의교회 위치 지도"></iframe>
+                    <div class="visit-card">
+                        <h3>해남성결의교회</h3>
+                        <ul>
+                            <li><i class="ri-map-pin-line"></i><span>전라남도 해남군 해남읍 서성2길 31</span></li>
+                            <li><i class="ri-parking-box-line"></i><span>교회 전용 주차장 + 바로 옆 공영주차장</span></li>
+                            <li><i class="ri-phone-line"></i><span><a href="tel:061-535-1999">061-535-1999</a></span></li>
+                            <li><i class="ri-mail-line"></i><span>haenamholych@gmail.com</span></li>
                         </ul>
-                        <div class="transport-info">
-                            <h4>교통편 안내</h4>
-                            <p>해남군청에서 도보 5분거리에 위치하고 있습니다. 주차공간이 마련되어 있으니 차량으로 오셔도 됩니다.</p>
+                        <div class="map-btns">
+                            <a class="map-naver" href="https://map.naver.com/p/search/전라남도 해남군 해남읍 서성2길 31" target="_blank" rel="noopener">네이버 지도</a>
+                            <a class="map-kakao" href="https://map.kakao.com/link/search/전라남도 해남군 해남읍 서성2길 31" target="_blank" rel="noopener">카카오맵</a>
+                            <a class="map-call" href="tel:061-535-1999">전화하기</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Footer -->
+        <!-- 온라인 -->
+        <section class="section-pad section-soft online">
+            <div class="container">
+                <div class="sec-title">
+                    <h2>먼저 예배를 보고 싶으신가요?</h2>
+                    <p>주일예배와 새벽기도회 말씀을 유튜브로 보실 수 있습니다.</p>
+                </div>
+                <a class="btn btn-warm" href="https://www.youtube.com/@%ED%95%B4%EB%82%A8%EC%84%B1%EA%B2%B0%EC%9D%98%EA%B5%90%ED%9A%8C" target="_blank" rel="noopener"><i class="ri-youtube-fill"></i>&nbsp;유튜브에서 예배 보기</a>
+            </div>
+        </section>
+
         <footer>
             <div class="container">
                 <p>&copy; 2024–2026 해남성결의교회. All rights reserved.</p>
             </div>
         </footer>
     </main>
+
+    <nav class="mobile-bar" aria-label="빠른 메뉴">
+        <a href="tel:061-535-1999"><i class="ri-phone-fill"></i>전화</a>
+        <a href="https://map.naver.com/p/search/전라남도 해남군 해남읍 서성2길 31" target="_blank" rel="noopener"><i class="ri-route-fill"></i>길찾기</a>
+        <a href="worship.html"><i class="ri-time-fill"></i>예배시간</a>
+    </nav>
+
 
     <script src="scripts/main.js"></script>
 </body>

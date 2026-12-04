@@ -1,0 +1,78 @@
+/* 처음 오시는 분 중심 첫 화면 */
+.welcome-hero{position:relative;color:#fff;text-align:center;padding:110px 0 70px;background:linear-gradient(rgba(20,20,22,.55),rgba(20,20,22,.65)),url('../assets/church_main.jpg') center/cover}
+.welcome-hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.35rem 1rem;border-radius:999px;font-size:.95rem;margin-bottom:1.2rem}
+.welcome-hero h1{font-size:2.9rem;line-height:1.3;font-weight:800;margin:0 0 1rem}
+.welcome-hero p.lead{font-size:1.2rem;opacity:.95;margin:0 auto 2rem;max-width:640px;line-height:1.7}
+.quick-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem 1rem;margin:0 auto 2.2rem}
+.quick-facts span{background:rgba(255,255,255,.95);color:#1c1c1e;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;font-size:1rem}
+.quick-facts i{color:#b8323a;margin-right:.35rem}
+.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.btn-warm{background:#b8323a;color:#fff;border:none}
+.btn-warm:hover{background:#9c2830}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid #fff}
+.btn-ghost:hover{background:#fff;color:#1c1c1e}
+.hero-cta .btn{padding:14px 26px;font-size:1.05rem;border-radius:999px;font-weight:700}
+.section-pad{padding:80px 0}
+.section-soft{background:#faf7f2}
+.sec-title{text-align:center;margin-bottom:2.6rem}
+.sec-title h2{font-size:2rem;font-weight:800;margin:0 0 .6rem}
+.sec-title p{color:#666;font-size:1.05rem;margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid #eee;border-radius:16px;padding:1.6rem 1.4rem;box-shadow:0 4px 18px rgba(0,0,0,.04)}
+.step .num{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:#b8323a;color:#fff;font-weight:800;margin-bottom:.9rem}
+.step h3{font-size:1.2rem;margin:0 0 .6rem}
+.step p{color:#555;margin:0;line-height:1.7;font-size:.98rem}
+.step a{color:#b8323a;font-weight:700}
+.greeting{display:grid;grid-template-columns:320px 1fr;gap:3rem;align-items:center}
+.greeting img{width:100%;border-radius:18px;object-fit:cover;aspect-ratio:4/5}
+.greeting blockquote{margin:0;font-size:1.2rem;line-height:1.9;color:#333}
+.greeting .sign{margin-top:1.2rem;font-weight:700;color:#1c1c1e}
+.greeting .more{display:inline-block;margin-top:1rem;color:#b8323a;font-weight:700}
+.space-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.space{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;display:block;color:#fff}
+.space img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.space:hover img{transform:scale(1.04)}
+.space span{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .8rem;background:linear-gradient(transparent,rgba(0,0,0,.7));font-weight:700}
+.space small{display:block;font-weight:400;opacity:.9;font-size:.82rem;margin-top:.15rem}
+.home-news{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.home-news a{display:block;background:#fff;border:1px solid #eee;border-radius:14px;padding:1.4rem 1.5rem;color:inherit;text-decoration:none}
+.home-news a:hover{box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.home-news .cat{display:inline-block;background:#b8323a;color:#fff;font-size:.75rem;font-weight:700;padding:.1rem .5rem;border-radius:999px;margin-right:.4rem}
+.home-news .d{color:#888;font-size:.85rem}
+.home-news h3{margin:.4rem 0 .3rem;font-size:1.15rem}
+.home-news p{margin:0;color:#555;font-size:.95rem}
+.visit{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:stretch}
+.visit iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:16px}
+.visit-card{background:#fff;border:1px solid #eee;border-radius:16px;padding:1.8rem}
+.visit-card h3{margin:0 0 1rem;font-size:1.3rem}
+.visit-card ul{list-style:none;padding:0;margin:0 0 1.4rem}
+.visit-card li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px dashed #eee;line-height:1.6}
+.visit-card li i{color:#b8323a;font-size:1.2rem}
+.map-btns{display:flex;flex-wrap:wrap;gap:.6rem}
+.map-btns a{flex:1;min-width:120px;text-align:center;padding:.75rem;border-radius:10px;font-weight:700;text-decoration:none}
+.map-naver{background:#03c75a;color:#fff}.map-kakao{background:#fee500;color:#191919}.map-call{background:#1c1c1e;color:#fff}
+.online{text-align:center}
+.online .btn{border-radius:999px;padding:14px 28px;font-weight:700}
+/* 모바일 하단 고정 바 */
+.mobile-bar{display:none}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.space-grid{grid-template-columns:1fr 1fr}.greeting{grid-template-columns:1fr;gap:1.5rem}.greeting img{max-width:260px;margin:0 auto}.visit{grid-template-columns:1fr}}
+@media(max-width:600px){
+ .welcome-hero{padding:80px 0 50px}.welcome-hero h1{font-size:2rem}.welcome-hero p.lead{font-size:1.05rem}
+ .steps,.home-news{grid-template-columns:1fr}
+ .section-pad{padding:56px 0}.sec-title h2{font-size:1.6rem}
+ body{padding-bottom:64px}
+ .mobile-bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid #e5e5e5;box-shadow:0 -4px 14px rgba(0,0,0,.06)}
+ .mobile-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:.55rem 0;font-size:.8rem;color:#1c1c1e;text-decoration:none;font-weight:600}
+ .mobile-bar a i{font-size:1.35rem;color:#b8323a}
+}
+body{word-break:keep-all}
+@media(max-width:600px){.welcome-hero p.lead br{display:none}.quick-facts span{font-size:.92rem;padding:.5rem .9rem}}
+.strengths{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+.strength{background:#fff;border-radius:18px;padding:2rem 1.9rem;border:1px solid #efe6da;box-shadow:0 6px 22px rgba(120,80,40,.06)}
+.strength .ico{width:52px;height:52px;border-radius:14px;background:#fbefe9;color:#b8323a;display:flex;align-items:center;justify-content:center;font-size:1.6rem;margin-bottom:1rem}
+.strength h3{font-size:1.3rem;margin:0 0 .7rem;line-height:1.4}
+.strength p{margin:0 0 .9rem;color:#444;line-height:1.8}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips span{background:#faf4ec;border:1px solid #eadbc8;color:#5a4632;font-size:.88rem;padding:.3rem .75rem;border-radius:999px}
+.chips span b{color:#b8323a;font-weight:700;margin-right:.25rem}
+@media(max-width:800px){.strengths{grid-template-columns:1fr}.strength{padding:1.6rem 1.4rem}}
